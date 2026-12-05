@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matheus Araujo | Desenvolvedor Full Stack Pleno</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="./root/style.css" />
+</head>
+<body>
+  <!-- Barra de progresso do scroll -->
+  <div id="scroll-progress"></div>
+
+  <!-- Canvas de partículas interativas no fundo -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-content">
+      <a href="#inicio" class="logo scroll-link">
+        <span class="logo-bracket">&lt;</span>MATHEUS<span class="logo-dot">.</span>DEV<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link scroll-link active">Início</a></li>
+          <li><a href="#sobre" class="nav-link scroll-link">Sobre</a></li>
+          <li><a href="#stacks" class="nav-link scroll-link">Tecnologias</a></li>
+          <li><a href="#projetos" class="nav-link scroll-link">Projetos</a></li>
+          <li><a href="#contato" class="nav-link scroll-link">Contato</a></li>
+        </ul>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SEÇÃO 1: INÍCIO (HERO) -->
+    <section id="inicio" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal-left">
+          <span class="badge">DISPONÍVEL PARA NOVOS DESAFIOS</span>
+          <h1>Olá, eu sou <br /><span class="highlight">Matheus Araujo</span></h1>
+          <h2 class="typing-wrapper">
+            Desenvolvedor <span id="typing-text"></span><span class="cursor">|</span>
+          </h2>
+          <p class="hero-desc">
+            Engenheiro de software <strong>Full Stack Pleno com 4 anos de experiência</strong> construindo aplicações web corporativas, APIs REST de alta performance e aplicativos mobile escaláveis.
+          </p>
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary scroll-link">
+              Ver Projetos <i class="fa-solid fa-arrow-down"></i>
+            </a>
+            <a href="#contato" class="btn btn-outline scroll-link">
+              Entrar em Contato
+            </a>
+          </div>
+          <div class="hero-socials">
+            <a href="https://github.com/MatheusAraujoDeMelo?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/matheus-araujo-de-melo-0570452b6/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://wa.me/5548999646579" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper reveal-right">
+          <div class="photo-frame" id="tilt-card">
+            <div class="photo-border-anim"></div>
+            <!-- Substitua o src abaixo pela sua foto real (ex: ./img/perfil.jpg) -->
+            <img
+              src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?auto=format&fit=crop&w=800&q=80"
+              alt="Foto de Perfil - Matheus Araujo"
+              class="profile-photo"
+            />
+            <div class="floating-badge badge-exp">
+              <strong class="counter" data-target="4">0</strong><span>+ Anos</span>
+              <small>Experiência Pleno</small>
+            </div>
+            <div class="floating-badge badge-stack">
+              <i class="fa-solid fa-code"></i>
+              <span>Full Stack & Mobile</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#sobre" class="scroll-indicator scroll-link" aria-label="Rolar para baixo">
+        <span>Scroll</span>
+        <div class="mouse"><div class="wheel"></div></div>
+      </a>
+    </section>
+
+    <!-- SEÇÃO 2: SOBRE MIM -->
+    <section id="sobre" class="section about">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-subtitle">TRAJETÓRIA & FOCO</span>
+          <h2 class="section-title">Sobre <span>Mim</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content reveal-left">
+            <h3>Arquitetura sólida do banco de dados à interface final.</h3>
+            <p>
+              Ao longo dos últimos <strong>4 anos atuando como Desenvolvedor Full Stack Pleno</strong>, participei ativamente da criação, manutenção e modernização de sistemas críticos, portais institucionais, catálogos técnicos e plataformas B2B/B2C.
+            </p>
+            <p>
+              Tenho forte domínio no ecossistema back-end com <strong>PHP (Laravel e CakePHP)</strong> e <strong>Java com Spring Boot</strong>, estruturando <strong>APIs REST</strong> seguras e modelando bancos relacionais como <strong>MySQL</strong> e <strong>PostgreSQL</strong>. No front-end e mobile, entrego interfaces modernas e responsivas com <strong>React, Angular, React Native e Expo</strong>.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <i class="fa-solid fa-server"></i>
+                <div>
+                  <h4>Back-End & APIs</h4>
+                  <span>Sistemas legados e modernos de alta disponibilidade</span>
+                </div>
+              </div>
+              <div class="highlight-item">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <div>
+                  <h4>Web & Mobile</h4>
+                  <span>Interfaces fluidas focadas em conversão e UX</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-stats reveal-right">
+            <div class="stat-card">
+              <h4 class="counter" data-target="4">0</h4>
+              <p>Anos de Experiência Profissional</p>
+            </div>
+            <div class="stat-card">
+              <h4 class="counter" data-target="25">0</h4>
+              <p>Projetos Web & Mobile Entregues</p>
+            </div>
+            <div class="stat-card">
+              <h4 class="counter" data-target="10">0</h4>
+              <p>Tecnologias em Produção</p>
+            </div>
+            <div class="stat-card accent-card">
+              <h4>100%</h4>
+              <p>Foco em Código Limpo & Escalabilidade</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 3: STACKS & TECNOLOGIAS -->
+    <section id="stacks" class="section stacks">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-subtitle">FERRAMENTAS DO DIA A DIA</span>
+          <h2 class="section-title">Minhas <span>Tecnologias</span></h2>
+        </div>
+
+        <div class="stacks-grid">
+          <div class="stack-card reveal-up">
+            <div class="stack-icon"><i class="fa-solid fa-gears"></i></div>
+            <h3>Back-End & APIs</h3>
+            <p>Desenvolvimento de regras de negócio complexas, integrações e microsserviços.</p>
+            <div class="tags">
+              <span>PHP</span>
+              <span>Laravel</span>
+              <span>CakePHP</span>
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>API REST</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal-up">
+            <div class="stack-icon"><i class="fa-solid fa-laptop-code"></i></div>
+            <h3>Front-End Web</h3>
+            <p>Aplicações SPA, painéis administrativos dinâmicos e sites institucionais otimizados.</p>
+            <div class="tags">
+              <span>React</span>
+              <span>Angular</span>
+              <span>JavaScript / TS</span>
+              <span>HTML5 & CSS3</span>
+              <span>UI Responsiva</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal-up">
+            <div class="stack-icon"><i class="fa-solid fa-mobile-button"></i></div>
+            <h3>Desenvolvimento Mobile</h3>
+            <p>Aplicativos híbridos e nativos multiplataforma publicados para Android e iOS.</p>
+            <div class="tags">
+              <span>React Native</span>
+              <span>Expo</span>
+              <span>Push Notifications</span>
+              <span>Consumo de APIs</span>
+            </div>
+          </div>
+
+          <div class="stack-card reveal-up">
+            <div class="stack-icon"><i class="fa-solid fa-database"></i></div>
+            <h3>Banco de Dados & DevOps</h3>
+            <p>Modelagem relacional, otimização de queries, versionamento e deploy contínuo.</p>
+            <div class="tags">
+              <span>MySQL</span>
+              <span>PostgreSQL</span>
+              <span>Git & GitHub</span>
+              <span>Docker</span>
+              <span>Linux</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 4: PROJETOS (CARROSSEL) -->
+    <section id="projetos" class="section projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-subtitle">PORTFÓLIO SELECIONADO</span>
+          <h2 class="section-title">Projetos <span>Desenvolvidos</span></h2>
+        </div>
+
+        <div class="carousel-wrapper reveal-up">
+          <button class="carousel-btn prev-btn" id="prev-project" aria-label="Projeto anterior">
+            <i class="fa-solid fa-chevron-left"></i>
+          </button>
+
+          <div class="carousel-viewport" id="carousel-viewport">
+            <div class="carousel-track" id="carousel-track">
+              <!-- Projeto 1: Burnweb -->
+              <article class="project-card">
+                <div class="project-img">
+                  <img src="https://www.burnweb.com.br/media/banners/banner_32.jpg" alt="Burnweb" />
+                  <span class="project-badge">Agência & Web</span>
+                </div>
+                <div class="project-body">
+                  <h3>Burnweb</h3>
+                  <p>Plataforma institucional para agência de desenvolvimento web e soluções digitais, com vitrine de serviços, portfólio e captação de leads.</p>
+                  <div class="project-techs">
+                    <span>PHP</span>
+                    <span>CakePHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://www.burnweb.com.br/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Projeto 2: MDS Freios -->
+              <article class="project-card">
+                <div class="project-img">
+                  <img src="https://www.mdsfreios.com.br/media/banners/banner_85.png" alt="MDS Freios" />
+                  <span class="project-badge">Indústria Automotiva</span>
+                </div>
+                <div class="project-body">
+                  <h3>MDS Freios</h3>
+                  <p>Portal corporativo e catálogo digital para indústria de componentes automotivos, com busca técnica de produtos e painel administrativo.</p>
+                  <div class="project-techs">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>HTML/CSS</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://www.mdsfreios.com.br/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Projeto 3: Prolincon -->
+              <article class="project-card">
+                <div class="project-img">
+                  <img src="https://www.prolincon.com.br/media/servicos/capa_1.png" alt="Prolincon" />
+                  <span class="project-badge">Engenharia & Construção</span>
+                </div>
+                <div class="project-body">
+                  <h3>Prolincon</h3>
+                  <p>Site institucional voltado ao setor de engenharia e infraestrutura, apresentando portfólio de obras, soluções técnicas e atendimento comercial.</p>
+                  <div class="project-techs">
+                    <span>PHP</span>
+                    <span>CakePHP</span>
+                    <span>MySQL</span>
+                    <span>UI Responsiva</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://www.prolincon.com.br/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Projeto 4: Logicsoft -->
+              <article class="project-card">
+                <div class="project-img">
+                  <img src="https://logicsoft.inf.br/novo/image/c3JjPW1lZGlhL2Jhbm5lcnMvYmFubmVyXzI0LnBuZyZyPTE3NDI0MDQzNTQmej0w/banner_24.png" alt="Logicsoft" />
+                  <span class="project-badge">Software & ERP</span>
+                </div>
+                <div class="project-body">
+                  <h3>Logicsoft</h3>
+                  <p>Portal moderno para empresa de tecnologia e sistemas de gestão, estruturado com foco em performance, apresentação de módulos e suporte ao cliente.</p>
+                  <div class="project-techs">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                    <span>API REST</span>
+                  </div>
+                  <div class="project-links">
+                    <a href="https://www.logicsoft.inf.br/novo/" target="_blank" rel="noopener noreferrer" class="btn-link">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Site
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-btn next-btn" id="next-project" aria-label="Próximo projeto">
+            <i class="fa-solid fa-chevron-right"></i>
+          </button>
+        </div>
+
+        <!-- Indicadores (bolinhas) do carrossel -->
+        <div class="carousel-dots" id="carousel-dots"></div>
+      </div>
+    </section>
+
+    <!-- SEÇÃO 5: CONTATO + FOOTER -->
+    <section id="contato" class="section contact">
+      <div class="container contact-container">
+        <div class="section-header reveal-up">
+          <span class="section-subtitle">VAMOS CONVERSAR</span>
+          <h2 class="section-title">Entre em <span>Contato</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal-left">
+            <h3>Pronto para tirar seu projeto do papel ou reforçar seu time?</h3>
+            <p>
+              Estou aberto a oportunidades como Desenvolvedor Full Stack Pleno, projetos freelance e consultorias em arquitetura web e mobile.
+            </p>
+
+            <div class="contact-cards">
+              <a href="mailto:seuemail@dominio.com" class="contact-item">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span>E-mail</span>
+                  <strong>seuemail@dominio.com</strong>
+                </div>
+              </a>
+
+              <a href="https://wa.me/5548999646579" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <i class="fa-brands fa-whatsapp"></i>
+                <div>
+                  <span>WhatsApp</span>
+                  <strong>+55 (48) 99964-6579</strong>
+                </div>
+              </a>
+
+              <a href="https://www.linkedin.com/in/matheus-araujo-de-melo-0570452b6/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <i class="fa-brands fa-linkedin"></i>
+                <div>
+                  <span>LinkedIn</span>
+                  <strong>/in/matheus-araujo-de-melo-0570452b6</strong>
+                </div>
+              </a>
+
+              <a href="https://github.com/MatheusAraujoDeMelo?tab=repositories" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <i class="fa-brands fa-github"></i>
+                <div>
+                  <span>GitHub</span>
+                  <strong>github.com/MatheusAraujoDeMelo</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal-right" id="contact-form">
+            <div class="form-group">
+              <label for="nome">Seu Nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Ex: João Silva" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Seu E-mail</label>
+              <input type="email" id="email" name="email" placeholder="Ex: joao@empresa.com" required />
+            </div>
+            <div class="form-group">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="4" placeholder="Conte sobre sua vaga ou projeto..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Enviar Mensagem <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <p class="form-feedback" id="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+
+      <!-- FOOTER -->
+      <footer class="footer">
+        <div class="container footer-content">
+          <p>&copy; <span id="current-year"></span> <strong>Matheus Araujo</strong>. Todos os direitos reservados.</p>
+          <a href="#inicio" class="back-to-top scroll-link" aria-label="Voltar ao topo">
+            Topo <i class="fa-solid fa-arrow-up"></i>
+          </a>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="./root/script.js"></script>
+</body>
+</html>
