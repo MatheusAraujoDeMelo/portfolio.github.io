@@ -375,6 +375,83 @@ document.addEventListener('DOMContentLoaded', () => {
     requestAnimationFrame(animateParticles);
   }
 
+  /* =========================================================
+     10. FULLPAGE SCROLL POR SEÇÃO NO DESKTOP (WHEEL + TECLADO)
+  ========================================================= */
+  const allSections = Array.from(document.querySelectorAll('.section'));
+  let isScrollingSection = false;
+  const scrollCooldown = 850; // Tempo de trava (ms) entre uma troca e outra
+
+  function getCurrentSectionIndex() {
+    const scrollPos = window.scrollY + window.innerHeight / 3;
+    let index = 0;
+    allSections.forEach((sec, idx) => {
+      if (scrollPos >= sec.offsetTop) {
+        index = idx;
+      }
+    });
+    return index;
+  }
+
+  function goToSection(index) {
+    if (index < 0 || index >= allSections.length) return;
+    isScrollingSection = true;
+
+    allSections[index].scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+
+    setTimeout(() => {
+      isScrollingSection = false;
+    }, scrollCooldown);
+  }
+
+  // Evento da rodinha do mouse / trackpad
+  window.addEventListener(
+    'wheel',
+    (e) => {
+      // Ativa apenas no desktop (onde cada seção tem 100vh)
+      if (window.innerWidth < 992) return;
+
+      // Impede o scroll nativo picado no desktop
+      e.preventDefault();
+
+      if (isScrollingSection) return;
+
+      // Ignora micro-movimentos acidentais de trackpad
+      if (Math.abs(e.deltaY) < 20) return;
+
+      const currentIdx = getCurrentSectionIndex();
+
+      if (e.deltaY > 0) {
+        // Scroll para baixo -> próxima seção
+        goToSection(currentIdx + 1);
+      } else {
+        // Scroll para cima -> seção anterior
+        goToSection(currentIdx - 1);
+      }
+    },
+    { passive: false }
+  );
+
+  // Suporte opcional para setas do teclado (Cima / Baixo / PageUp / PageDown)
+  window.addEventListener('keydown', (e) => {
+    if (window.innerWidth < 992) return;
+
+    // Não interfere enquanto o usuário estiver digitando no formulário
+    const activeTag = document.activeElement.tagName.toLowerCase();
+    if (activeTag === 'input' || activeTag === 'textarea') return;
+
+    if (['ArrowDown', 'PageDown'].includes(e.key)) {
+      e.preventDefault();
+      if (!isScrollingSection) goToSection(getCurrentSectionIndex() + 1);
+    } else if (['ArrowUp', 'PageUp'].includes(e.key)) {
+      e.preventDefault();
+      if (!isScrollingSection) goToSection(getCurrentSectionIndex() - 1);
+    }
+  });
+
   initParticles();
   animateParticles();
 });
